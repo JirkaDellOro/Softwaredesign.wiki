@@ -1,0 +1,1 @@
+Schreiben Sie ein kleines Programm, welches zunächst einhundert Werte im Bereich von 100.0 bis 200.0 zufällig erzeugt und in einem Array speichert. Dann sollen die Werte als Graph in aufsteigender Folge in einem Diagramm ausgegeben und der Mittelwert, sowie der Median, mit einer farbigen Linie markiert werden.
