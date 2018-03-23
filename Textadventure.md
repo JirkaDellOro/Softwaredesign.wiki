@@ -28,7 +28,7 @@ export class Character {
         this.health -= _damage;
         if (this.isAlive())
             return this.name + 
-	" yells: \"Please don't hit me, my health dropped to " + 				this.health + "\"";
+	" yells: \"Please don't hit me, my health dropped to " + this.health + "\"";
         else
             return "Aaargh!";
     }
