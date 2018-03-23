@@ -1,0 +1,6 @@
+ 5.0  Zufallsgedicht
+Schreiben Sie ein kleines Programm, welches ein zufällig kreiertes Gedicht von wenigstens fünf Zeilen ausgibt. Sie einzelnen Sätze sind primitiv und werden nur aus Subjekt, Prädikat und dem Plural des Objekts gebildet. Beispiel: „Snape braut Zaubertränke“. Die Worte hierfür sollen zu Programmbeginn als literale Initialisierung in drei Arrays definiert sein. Im Gedicht sollen alle Worte verwendet werden, aber keines mehrfach. Bei jedem Programmlauf sollen die Worte zufällig kombiniert werden, so dass die Wahrscheinlichkeit für zwei aufeinanderfolgende identische Gedichte gering ist. Die Zeilen können sich reimen, müssen aber nicht. Ein Alert-Popup dient zur Ausgabe.
+ 5.0.1  Konzeption
+Untersuchen Sie die splice-Methode der Arrays, sie wird hilfreich sein.  Definieren Sie die zu verwendenden Worte und konzipieren Sie eine Schleife, welche die in den Arrays gespeicherten Worte verarbeitet. Die einzelnen fertigen Zeilen des Gedichtes sollen vor der Ausgabe in einem neuen Array gespeichert werden. Zur Trennung der Zeilen im Popup nutzen Sie das Sonderzeichen für eine neue Zeile: „\n“
+ 5.0.2  Produktion
+Setzen Sie den Code syntaktisch korrekt um. Da keine grafische Ausgabe erforderlich ist, soll Setup.ts bei dieser Aufgabe nicht eingebunden werden.
