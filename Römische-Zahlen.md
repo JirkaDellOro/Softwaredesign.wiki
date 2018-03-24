@@ -1,4 +1,4 @@
-5.2) Entwerfen Sie eine Methode „getRomanNumber(...)“ welche einen beliebigen Integer-Wert zwischen 0 und 999 entgegen nimmt, und die Zahl in römischer Schreibweise entsprechend der Subtraktionsregel (siehe Tipps) als Zeichenkette zurückliefert. Implementieren Sie die Methode setup( ) wie unten vorgegeben, welche die Ausgabe rechts liefert. Selbstverständlich muss auch für andere Werte von arabicNumber die korrekte Ausgabe erzeugt werden.
+Entwerfen Sie eine Methode „getRomanNumber(...)“ welche einen beliebigen Integer-Wert zwischen 0 und 999 entgegen nimmt, und die Zahl in römischer Schreibweise entsprechend der Subtraktionsregel (siehe Tipps) als Zeichenkette zurückliefert.
 
 Tipps: 
 um die Übersichtlichkeit zu wahren, lassen Sie aus der Methode getRomanNumber(...) je eine Methode für die Hunderter, die Zehner und die Einer aufrufen, welche jeweils die richtige Buchstabenfolge liefern.
