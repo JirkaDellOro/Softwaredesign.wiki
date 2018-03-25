@@ -2,9 +2,6 @@ Entwickeln Sie ein kleines Programm, welches Oberfläche A und Volumen V der dre
 Mit d als Kantenlänge bzw. Durchmesser gilt für
 - den Kubus A=6d², V=d³
 - die Kugel A=πd², V=πd³/6
-- den Oktaeder A=2d²&#x221a;3 , V=
-Das Ganze soll mit Hilfe mehrerer Funktionen erreicht werden. 
-# Konzeption
-Konzipieren Sie eine Funktion getSphereInfo(...), welche den Durchmesser der Kugel als Zahlenwert entgegen nimmt und die fertige Zeichenkette für die Ausgabe zurück liefert. Diese Funktion soll drei weitere Funktionen nutzen, welche ebenfalls den Durchmesser entgegen nehmen und jeweils die Größe von Umfang, Oberfläche und Volumen zurückliefern. Skizzieren Sie zudem die Ein- und Ausgabe.
-# Produktion
-Implementieren Sie das Programm syntaktisch korrekt. Achten Sie strikt auf den Stil bei der Namensgebung und auf die Typisierung!
+- den Oktaeder A=2(&#x221a;3)d² , V=(&#x221a;2)d³/3  
+Das Ganze soll mit Hilfe mehrerer Funktionen erreicht werden. Implementieren Sie für jeden Körper zwei Funktionen, wie getCubeSurface(...) und getCubeVolume(...) welche jeweils die Länge entgegen nehmen und die Größe der Oberfläche bzw. des Volumens zurück liefern. Implementieren Sie zudem für jeden Körper eine Funktion, wie getCubeInfo(...), welche ebenfalls die Länge entgegen nimmt und eine wohlformatierte Zeichenkette für die Ausgabe liefert.  
+Implementieren Sie schließlich das Hauptprogramm, welches die eingegeben Zeichenkette untersucht und die korrekte Ausgabe bewerkstelligt.
