@@ -3,6 +3,7 @@ Gegeben ist folgende Hauptfunktion eines Programms:
         static void Main(string[] args)
         {
             Console.WriteLine("Bitte einen kleinen Satz eingeben");
+            Console.Write("> ");
             var text = Console.ReadLine();
             string letters = reverseLetters(text);
             string words = reverseWords(text);
@@ -15,7 +16,7 @@ Implementieren Sie die Funktionen reverseLetters(...),  reverseWords(...) und re
 Nachfolgend ein Beispiel für die Ein- und Ausgabe:
 ```
 Bitte einen kleinen Satz eingeben
-Die Maus frisst Käse
+> Die Maus frisst Käse
 eiD suaM tssirf esäK
 Käse frisst Maus Die
 esäK tssirf suaM eiD
