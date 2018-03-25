@@ -7,4 +7,7 @@ Mit d als Kantenlänge bzw. Durchmesser gilt für
 
 Das Ganze soll mit Hilfe mehrerer Funktionen erreicht werden. Implementieren Sie für jeden Körper zwei Funktionen, wie getCubeSurface(...) und getCubeVolume(...) welche jeweils die Größe entgegen nehmen und den Betrag der Oberfläche bzw. des Volumens zurück liefern. Implementieren Sie zudem für jeden Körper eine Funktion, wie getCubeInfo(...), welche ebenfalls die Größe entgegen nimmt und eine wohlformatierte Zeichenkette für die Ausgabe liefert. Die Zahlenwerte sollen dabei mit zwei Nachkommastellen ausgegeben werden.  
 
-Implementieren Sie schließlich das Hauptprogramm, welches die eingegeben Zeichenkette untersucht und die korrekte Ausgabe bewerkstelligt. 
+Implementieren Sie schließlich das Hauptprogramm, welches die eingegeben Zeichenkette untersucht und die korrekte Ausgabe bewerkstelligt. Nachfolgend ein Beispiel für die Ausgabe nach dem Aufruf mit "dotnet run o 2,34"
+```
+Oktaeder:  A=10,95 | V=4,27
+```
