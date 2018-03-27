@@ -1,0 +1,3 @@
+Entwerfen Sie eine Methode „getRomanNumber(...)“ welche einen beliebigen Integer-Wert zwischen 0 und 999 entgegen nimmt, und die Zahl in römischer Schreibweise entsprechend der Subtraktionsregel (siehe Tipps) als Zeichenkette zurückliefert.  
+
+Um die Übersichtlichkeit zu wahren, lassen Sie aus der Methode getRomanNumber(...) je eine Methode für die Hunderter, die Zehner und die Einer aufrufen, welche jeweils die richtige Buchstabenfolge liefern. Bezüglich der Umrechnung studieren Sie die Seite http://www.roemische-zahlen.net/, auf der Sie Tabellen und auch einen Rechner finden, womit Sie ihre Ergebnisse überprüfen können.
