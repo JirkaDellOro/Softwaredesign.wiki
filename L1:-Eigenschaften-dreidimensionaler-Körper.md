@@ -1,4 +1,4 @@
-Entwickeln Sie ein kleines Programm, welches Oberfläche A und Volumen V der dreidimensionalen Körper Würfel, Kugel und Oktaeder berechnet und ausgibt. Der Nutzer gibt bei Aufruf des Programms in der Kommandozeile einen Buchstaben für den Typ des Körpers an (w, k oder o) sowie die Größe als Kantenlänge bzw. den Durchmesser.  
+Entwickeln Sie ein kleines Programm, welches Oberfläche A und Volumen V der dreidimensionalen Körper Würfel, Kugel und Oktaeder berechnet und ausgibt. Der Nutzer gibt bei Aufruf des Programms in der Kommandozeile einen Buchstaben für den Typ des Körpers an (w, k oder o) sowie die Größe als Kantenlänge bzw. Durchmesser.  
 
 Mit d als Kantenlänge bzw. Durchmesser gilt für
 - den Kubus A=6d², V=d³
