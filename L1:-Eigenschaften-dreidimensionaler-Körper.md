@@ -9,5 +9,5 @@ Das Ganze soll mit Hilfe mehrerer Funktionen erreicht werden. Implementieren Sie
 
 Implementieren Sie schließlich das Hauptprogramm, welches die eingegeben Zeichenkette untersucht und die korrekte Ausgabe bewerkstelligt. Nachfolgend ein Beispiel für die Ausgabe nach dem Aufruf mit "dotnet run o 2,34"
 ```
-Oktaeder:  A=10,95 | V=4,27
+Oktaeder:  A=18,97 | V=6,04
 ```
