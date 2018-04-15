@@ -1,4 +1,6 @@
 [[Aufgaben S18 | Home]]
 
 [[Aufgabe 1.1: Körpereigenschaften  | L1: Eigenschaften dreidimensionaler Körper]]  
-[[Aufgabe 1.2: Zufallsgedicht  | L2: Zufallsgedicht]]
+[[Aufgabe 1.2: Zufallsgedicht  | L2: Zufallsgedicht]]  
+
+[[Aufgabe 2: Debugging| https://github.com/JirkaDellOro/Softwaredesign/tree/master/L03_Debugging#%C3%9Cbungsaufgabe]]
