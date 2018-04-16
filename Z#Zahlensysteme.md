@@ -1,5 +1,0 @@
-6.2) Entwerfen Sie eine Methode „toHexal(...)“ welche einen beliebigen Integer-Wert zwischen   0 und 1023 entgegen nimmt, und eine Zahl im Sechser-System zurückliefert. Der Datentyp soll dabei weiterhin Integer sein, ist aber anders zu interpretieren. Eine 23 bedeutet 2*6+3, also dezimal eine 15. Entwickeln Sie eine zweite Methode „toDezimal(...)“ welche eine solche Hexalzahl entgegen nimmt und den Wert als Dezimalzahl zurückliefert.
-
-Ergänzen Sie das untenstehende Programm mit Ihren Methoden, so dass es das rechtsstehende Ergebnis liefert.
-
-Bonusaufgabe: mit Ihren Erkenntnissen können Sie nun eine Methode „toBaseFromBase(int _from, int _to, int _value)“ kreieren, welche vom Dezimalsystem in jedes andere Zahlensystem mit einer Basis zwischen 2 und 10, und genauso zurück konvertieren kann. Diese kann dann folglich auch zwischen zwei beliebigen Zahlensystemen  umrechnen, in dem Sie sich selbst aufruft und so den Wert zunächst ins Dezimalsystem und anschließend ins Zielsystem konvertiert.
