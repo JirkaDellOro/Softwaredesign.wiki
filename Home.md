@@ -1,1 +1,1 @@
-Softaredesign Aufgabenwiki
+Softwaredesign Aufgabenwiki
