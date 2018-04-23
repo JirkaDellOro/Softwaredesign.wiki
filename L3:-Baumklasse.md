@@ -2,7 +2,7 @@ Entwickeln Sie eine generische Klasse Tree und/oder TreeNode, welche Elemente de
 
 Entwickeln Sie Methoden der Klasse, um neue Knoten zu erzeugen, solche Knoten anderen als Kindkoten zuzuordnen und Knoten aus dem Baum zu entfernen. Entwickeln Sie weiterhin eine Methode `PrintTree(...)`, welche die im Baum gespeicherten Elemente und die hierarchische Beziehung der zugeordnete Knoten ausgibt.
 
-Der Code
+Beispielsweise könnte folgender Code
 ```
 var tree = new Tree<String>();
 var root = tree.CreateNode("root");
@@ -23,7 +23,7 @@ child1.RemoveChild(grand12);
 root.PrintTree();            
 ```
 
-liefert in diesem Beispiel folgende Ausgabe:
+die untenstehende Ausgabe erzeugen:
 ```
 root
 *child1
