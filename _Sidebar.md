@@ -6,3 +6,5 @@
 [[Aufgabe 2: Debugging| https://github.com/JirkaDellOro/Softwaredesign/tree/master/L03_Debugging#%C3%9Cbungsaufgabe]]  
 
 [[Aufgabe 3: Zahlensysteme  | L2: Zahlensysteme]]  
+
+[[Aufgabe 4: Generischer Baum| L3: Generischer Baum]]  
