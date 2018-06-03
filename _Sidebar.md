@@ -11,6 +11,6 @@
 
 [[Aufgabe 5: Suche im Baum | L3: Suche im Baum]]  
 
-[[Aufgabe 6: Aktivitätsdiagramme | L2: Aktivitätsdiagramme]]  
+[[Aufgabe 6: Klassendiagramme | L2: Klassendiagramme]]  
 
 [[Aufgabe 7: Design-Patterns | L2: Design-Patterns]]  
