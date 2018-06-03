@@ -3,10 +3,14 @@
 [[Aufgabe 1.1: Körpereigenschaften  | L1: Eigenschaften dreidimensionaler Körper]]  
 [[Aufgabe 1.2: Zufallsgedicht  | L2: Zufallsgedicht]]  
 
-[[Aufgabe 2: Debugging| https://github.com/JirkaDellOro/Softwaredesign/tree/master/L03_Debugging#%C3%9Cbungsaufgabe]]  
+[[Aufgabe 2: Debugging | https://github.com/JirkaDellOro/Softwaredesign/tree/master/L03_Debugging#%C3%9Cbungsaufgabe]]  
 
-[[Aufgabe 3: Zahlensysteme  | L2: Zahlensysteme]]  
+[[Aufgabe 3: Zahlensysteme | L2: Zahlensysteme]]  
 
-[[Aufgabe 4: Generischer Baum| L3: Generischer Baum]]  
+[[Aufgabe 4: Generischer Baum | L3: Generischer Baum]]  
 
-[[Aufgabe 5: Suche im Baum| L3: Suche im Baum]]  
+[[Aufgabe 5: Suche im Baum | L3: Suche im Baum]]  
+
+[[Aufgabe 6: Aktivitätsdiagramme | L2: Aktivitätsdiagramme]]  
+
+[[Aufgabe 7: Design-Patterns | L2: Design-Patterns]]  
