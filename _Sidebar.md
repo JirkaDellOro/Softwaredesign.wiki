@@ -8,3 +8,5 @@
 [[Aufgabe 3: Zahlensysteme  | L2: Zahlensysteme]]  
 
 [[Aufgabe 4: Generischer Baum| L3: Generischer Baum]]  
+
+[[Aufgabe 5: Suche im Baum| L3: Suche im Baum]]  
