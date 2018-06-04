@@ -4,7 +4,7 @@ In fortwährendem Zyklus soll in der Konsole das Spielfeld ausgegeben und der je
 
 Eine Implementation ist nicht erforderlich, kann aber zur Überprüfung vorgenommen werden.
 
-Ein beispielhafter Spielzustand könnte etwas so aussehen: 
+Ein beispielhafter Spielzustand könnte etwa so aussehen: 
 ```
   - - -
 | o     |
