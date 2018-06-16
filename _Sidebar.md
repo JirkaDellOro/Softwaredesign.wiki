@@ -13,6 +13,6 @@
 
 [[Aufgabe 6: Klassendiagramme | L2: Klassendiagramme]]  
 
-[[Aufgabe 7: Design-Patterns | L2: Design-Patterns]]  
-
 [[Aufgabe 8: Aktivitätsdiagramme | L3: Aktivitätsdiagramm zu OXO]]  
+
+[[Aufgabe 9: Implementation OXO | L2: Implementation OXO]]  
