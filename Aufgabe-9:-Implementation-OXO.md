@@ -1,0 +1,3 @@
+Implementieren Sie nun OXO entsprechend Ihres Entwurfes syntaktisch korrekt und lauffähig. Achten Sie dabei besonders auf die Anwendung der Erkenntnisse von Clean Code und die Einhaltung der Stil-Regeln!
+
+PS: der Entwurf, den wir gemeinsam im Praktikum erarbeitet haben, enthält eine Unschönheit. Wenn das Spiel endet, wird der letzte Stand des Spielfeldes nicht angezeigt. Ändern Sie ihr Aktivitätsdiagramm derart, dass dies behoben ist und laden Sie es erneut hoch.
