@@ -5,13 +5,25 @@ Die Spielerin soll durch Räume und Plätze navigieren können, hierzu stehen ih
 
 Die Abbildung zeigt ein solches Fenster nach der Eingabe von „look“ in einem beispielhaften Raum. 
 ```
-asdv
+You are in a barely lit cavern. You See
+a club
+a torch
+a potion
+What would you like to do?: commands
+commands(c), look(l), inventory(i), take(t) item, drop(d) item, quit(q)]
+What would you like to do?: : invento
 ```
-Der Nutzer ist gerade dabei das Wort „inventory“ einzugeben. Oben erscheint immer die Information zur letzten Aktion und ggf. die Liste der Gegenstände. Als Hilfestellung werden dem Nutzer bei jeder Ausgabe über dem Eingabefeld die Interaktionsmöglichkeiten dargestellt. Die Eingabe von „quit“ beendet das Programm. 
+Die Spielerin ist gerade dabei das Wort „inventory“ einzugeben. Oben erscheint immer die Information zur letzten Aktion und ggf. die Liste der Gegenstände. Als Hilfestellung werden dem Nutzer nach Eingabe von `command(c)` eine Liste der Interaktionsmöglichkeiten dargestellt. Die Eingabe von `quit(q)` beendet das Programm. 
 
-Konzipieren Sie zudem die Erweiterung Ihres Codes und der Interfaces derart, dass jeder Ort die Anzahl der Besuche speichert und diese beim Betreten durch den Nutzer in der Konsole ausgegeben wird. 
+Adventures leben von der Interaktion mit Charakteren in der Spielwelt. Integrieren Sie also Nicht-Spieler-Charaktere wie Monster oder virtuelle andere Abenteurer usw., die sich in ihrem Verhalten unterscheiden. Das Minimal-Verhalten ist die  Generierung einer Selbstbeschreibung für `look` und die Reaktion auf Angriffe durch die Spielerin mit beispielsweise `attack(a) <character>`. Intelligentere Charaktere haben ein eigenes Inventory, verfügen über Gegenstände und auch Informationen, die sie mit der Spielerin austauschen können und können eigenständig zwischen den Räumen und Plätzen navigieren. Hier ist Ihre Kreativität gefragt, sie können die Charaktere nach belieben ausbauen.  
 
-Adventures leben von der Interaktion mit Charakteren in der Spielwelt. Leiten Sie von der nebenstehenden Klasse „Character“ Subklassen ab, welche ganz verschiedene Arten von Charakteren beschreiben (z.B. Tiere, Monster, Menschen etc.), die sich in ihrem Verhalten unterscheiden. Dieses Verhalten ist hier reduziert auf die Reaktion auf einen Angriff durch den Spieler und die dabei und bei der Selbstbeschreibung zu generierende Zeichenkette für die Ausgabe. Verteilen Sie Objekte dieser Subklassen in den Räumen, damit der Spieler mit diesen interagieren kann. Die Interaktion ist ebenso reduziert auf die Anzeige der Selbstbeschreibung des Charakters beim Kommando „look“ und die Anzeige der Reaktion beim Kommando „hit“. 10.0.1 Konzeption Untersuchen Sie den nebenstehenden Code der Superklasse. Konzipieren Sie dann Ihre Subklassen und deren abweichendes Verhalten. Zeichnen Sie ein entsprechendes Klassendiagramm. 10.0.2 Produktion Integrieren Sie zunächst die nebenstehende Klasse „Character“. Zur Nutzung der Klasse (und der Subklassen) muss lediglich das Interface „Location“ um die Eigenschaft „character“ vom Typ „Character“ erweitert werden. Zur Platzierung eines Charakters wird dann einfach dieser Eigenschaft bei der Definition des Raumes eine neue Instanz einer Subklasse zugewiesen. Soll sich kein Charakter im Raum befinden, wird der Wert „null“ zugewiesen. null ist ein reserviertes Wort und ein gültiger Wert für Objektreferenzen. Er gibt an, dass kein Objekt referenziert wird. Erweitern Sie dann den look-case in Ihrem Hauptprogramm gemäß nebenstehender Vorlage, so dass die Selbstbeschreibung des Charakters in die Szenenbeschreibung integriert wird. Definieren Sie dann analog einen hit-case, mit welchem die Reaktion des Charakters provoziert und seine Antwort ausgegeben wird. Implementieren Sie dann Ihre Subklassen und deren Instanzen! export class Character { name: string; health: number; strength: number;
+### Konzeption 
+
+
+Verteilen Sie Objekte dieser Subklassen in den Räumen, damit der Spieler mit diesen interagieren kann. Die Interaktion ist ebenso reduziert auf die Anzeige der Selbstbeschreibung des Charakters beim Kommando „look“ und die Anzeige der Reaktion beim Kommando „hit“. 
+
+### Konzeption  
+Untersuchen Sie den nebenstehenden Code der Superklasse. Konzipieren Sie dann Ihre Subklassen und deren abweichendes Verhalten. Zeichnen Sie ein entsprechendes Klassendiagramm. 10.0.2 Produktion Integrieren Sie zunächst die nebenstehende Klasse „Character“. Zur Nutzung der Klasse (und der Subklassen) muss lediglich das Interface „Location“ um die Eigenschaft „character“ vom Typ „Character“ erweitert werden. Zur Platzierung eines Charakters wird dann einfach dieser Eigenschaft bei der Definition des Raumes eine neue Instanz einer Subklasse zugewiesen. Soll sich kein Charakter im Raum befinden, wird der Wert „null“ zugewiesen. null ist ein reserviertes Wort und ein gültiger Wert für Objektreferenzen. Er gibt an, dass kein Objekt referenziert wird. Erweitern Sie dann den look-case in Ihrem Hauptprogramm gemäß nebenstehender Vorlage, so dass die Selbstbeschreibung des Charakters in die Szenenbeschreibung integriert wird. Definieren Sie dann analog einen hit-case, mit welchem die Reaktion des Charakters provoziert und seine Antwort ausgegeben wird. Implementieren Sie dann Ihre Subklassen und deren Instanzen! export class Character { name: string; health: number; strength: number;
 
 
 ### Konzeption  
