@@ -27,7 +27,7 @@ Adventures leben von der Interaktion mit Charakteren in der Spielwelt. Integrier
 Hinweise: Achten Sie darauf, dass Sie Daten und Algorithmen trennen. Das bedeutet, dass es möglich sein muss, weitere Räume und Plätze, Gegenstände und Charaktere ins Spiel zu integrieren, wobei lediglich die Erzeugung und Platzierung im Programm angegeben werden muss und keine weiteren Änderungen der Programmlogik erforderlich sind. Zur Implementation eines neuen, komplexen Charakterstyps darf nur die Notwendigkeit der Erweiterung einer Subklasse bestehen. Achten Sie auch darauf, dass das Programm sinnvoll auf mehrere Code-Dokumente verteilt werden soll. 
 
 ###  Produktion  
-Setzen Sie das Programm syntaktisch korrekt Schritt für Schritt in C#-Code um. Beachten Sie dabei die im Rahmen dieser Veranstaltung vermittelten Inhalte und 
+Setzen Sie das Programm syntaktisch korrekt Schritt für Schritt in C#-Code um. Beachten Sie dabei die im Rahmen dieser Veranstaltung vermittelten Inhalte und unsere [Code-Konventionen](https://github.com/JirkaDellOro/Softwaredesign/blob/master/L04_CleanCode/readme.md#konventionen-von-prof-m%C3%BCller), sowie die von [Microsoft](https://docs.microsoft.com/de-de/dotnet/csharp/programming-guide/inside-a-program/coding-conventions)
 
 ### Erweiterung
 Erweitern Sie ihre Konzeption um weitere Entitäten und versuchen Sie, eine Geschichte zu erzählen. Integrieren Sie dies dann ihn ihre Programmierung und prüfen Sie dadurch, ob sie richtig geplant haben und die Erweiterungen einfach zu implementieren sind. Refaktorieren Sie, sofern erforderlich. Gegebenenfalls können Sie auch die Logik erweitern, um beispielsweise Rätselmechaniken zu implementieren, wie das Öffnen von Schlössern mit den richtigen Schlüsseln.
