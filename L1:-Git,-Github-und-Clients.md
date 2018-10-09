@@ -2,7 +2,60 @@ Registriert euch (kostenlos) bei GitHub und installiert GitHub Desktop. Dabei wi
 
 Bildet Zweiergruppen
 
-i
+Die meisten 
+Aktionen lassen sich in GitHub Desktop auslösen. Soll der `git`-Kommandozeilenbefehl verwendet werden, kann
+entweder die mit GitHub Desktop mitinstallierte App "Git Shell" gestartet werden, oder eine
+Kommandozeile über den Menübefehl ""Repository > Open in PowerShell" eine Kommandozeile geöffnet werden.
+
+### Ein neues GitHub Projekt
+
+Entwickler **A** legt ein Projekt an und Entwickler **B** "holt" sich das Projekt auf seinen Rechner.
+
+> #### TODO
+> 
+> - Bildet Zweiergruppen.
+> - **A**: legt ein neues Git-Projekt auf Github (z.B. mit `git init` auf der Kommandozeile oder mit 
+>   GitHub Desktop (Menü "File->New repository") an.
+> - **A**: fügt dem Projekt eine simple HTML-Datei (Mit einem Titel im Header und einer Textzeile im Body) zu.
+> - **A**: überträgt die Änderung ins lokale Repository (mit `git commit -a` oder mit dem Commit Button in 
+>   GitHub Desktop).
+> - **A**: Lädt die Änderung ins Repository auf dem GitHub-Server (mit `push`).
+> - **A**: Macht Person B zum Contributor des Projektes (in den Projekt-Eigenschaften der GitHub-Web-Seite des
+>   Projektes).
+> - **B**: Holt sich erstmalig eine lokale Version des Remote-Repository mit `clone`.
+>
+
+
+### Änderungen synchronisieren
+
+Entwickler **B** ändert etwas und Entwickler A "holt" sich den neuesten Stand auf seinen Rechner.
+
+> #### TODO
+>
+> 1. **B**: legt eine neue Bilddatei in den Ordner und fügt das Bild per `<img>`-Tag der HTML-Datei hinzu,
+>   und fügt einen beschreibenden Text in die HTML-Datei ein.
+> 1. **B**: überträgt die Änderung ins lokale Repository (mit `git commit -a` oder mit dem Commit Button in 
+>   GitHub Desktop).
+> 1. **B**: Lädt die Änderung ins Repository auf dem GitHub-Server (mit `push`).
+> 1. **A**: Holt sich die Änderungen von B mit `pull`.
+
+### Zusammenhängende Änderungen einpflegen
+
+Entwickler **A** ändert das Bild und passt den beschreibenden Text an. Beides wird gleichzeitig eingepflegt.
+
+> #### TODO
+>
+> 1. **A**: Ändert den Inhalt der Bild-Datei.
+> 1. **A**: Ändert den beschreibenden Text in der HTML-Datei.
+> 1. **A**: überträgt die Änderung ins lokale Repository (mit `git commit -a` oder mit dem Commit Button in 
+>    GitHub Desktop).
+> 1. **A**: Lädt die Änderung ins Repository auf dem GitHub-Server (mit `push`).
+> 1. **B**: Holt sich die Änderungen von B mit `pull`.
+
+### Historischen Verlauf betrachten und alte Zustände wiederherstellen
+
+Sämtliche bisher vorgenommenen Änderungen sind von Git gespeichert worden. Mit Änderungen sind gemeint:
+
 - Änderungen an einzelnen Dateien
 - Hinzufügen von neuen Dateien
 - Löschen von Dateien
@@ -289,22 +342,3 @@ ursprünglichen Projektes gestellt werden. Dieser kann sich die (zunächst vorge
 ausprobieren und ggf. übernehmen, überarbeiten, kommentieren oder zurückweisen. 
 
 Git / GitHub unterstützt das Auslösen und das Bearbeiten von Pull-Requests. 
-  
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
