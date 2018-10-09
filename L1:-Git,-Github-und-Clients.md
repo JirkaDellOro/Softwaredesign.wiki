@@ -3,7 +3,7 @@ Aktionen lassen sich in GitHub Desktop auslösen. Soll der `git`-Kommandozeilenb
 entweder die mit GitHub Desktop mitinstallierte App "Git Shell" gestartet werden, oder eine
 Kommandozeile über den Menübefehl ""Repository > Open in PowerShell" eine Kommandozeile geöffnet werden.
 
-1. Bildet Zweiergruppen  
+# 1. Bildet Zweiergruppen  
 ### Ein neues GitHub Projekt  
 Entwickler **A** legt ein Projekt an und Entwickler **B** "holt" sich das Projekt auf seinen Rechner.  
 > #### TODO
@@ -16,7 +16,7 @@ Entwickler **A** legt ein Projekt an und Entwickler **B** "holt" sich das Projek
 > - **A**: Macht Person B zum Contributor des Projektes (in den Projekt-Eigenschaften der GitHub-Web-Seite des
 >   Projektes).
 > - **B**: Holt sich erstmalig eine lokale Version des Remote-Repository mit `clone`.  
-1. Änderungen synchronisieren  
+# 1. Änderungen synchronisieren  
 Entwickler **B** ändert etwas und Entwickler A "holt" sich den neuesten Stand auf seinen Rechner.
 > #### TODO  
 > 1. **B**: legt eine neue Bilddatei in den Ordner und fügt das Bild per `<img>`-Tag der HTML-Datei hinzu,
