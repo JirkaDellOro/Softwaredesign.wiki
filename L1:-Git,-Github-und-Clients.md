@@ -1,19 +1,12 @@
-Registriert euch (kostenlos) bei GitHub und installiert GitHub Desktop. Dabei wird auch gleich der "git" Kommandozeilen-Befehl mit installiert (über die App "Git Shell" oder den Menübefehl "Repository > Open in PowerShell" erreichbar).
-
-Bildet Zweiergruppen
-
-Die meisten 
+Registriert euch (kostenlos) bei GitHub und installiert GitHub Desktop. Dabei wird auch gleich der "git" Kommandozeilen-Befehl mit installiert (über die App "Git Shell" oder den Menübefehl "Repository > Open in PowerShell" erreichbar). Die meisten 
 Aktionen lassen sich in GitHub Desktop auslösen. Soll der `git`-Kommandozeilenbefehl verwendet werden, kann
 entweder die mit GitHub Desktop mitinstallierte App "Git Shell" gestartet werden, oder eine
 Kommandozeile über den Menübefehl ""Repository > Open in PowerShell" eine Kommandozeile geöffnet werden.
 
-### Ein neues GitHub Projekt
-
-Entwickler **A** legt ein Projekt an und Entwickler **B** "holt" sich das Projekt auf seinen Rechner.
-
+1. Bildet Zweiergruppen  
+### Ein neues GitHub Projekt  
+Entwickler **A** legt ein Projekt an und Entwickler **B** "holt" sich das Projekt auf seinen Rechner.  
 > #### TODO
-> 
-> - Bildet Zweiergruppen.
 > - **A**: legt ein neues Git-Projekt auf Github (z.B. mit `git init` auf der Kommandozeile oder mit 
 >   GitHub Desktop (Menü "File->New repository") an.
 > - **A**: fügt dem Projekt eine simple HTML-Datei (Mit einem Titel im Header und einer Textzeile im Body) zu.
@@ -22,16 +15,10 @@ Entwickler **A** legt ein Projekt an und Entwickler **B** "holt" sich das Projek
 > - **A**: Lädt die Änderung ins Repository auf dem GitHub-Server (mit `push`).
 > - **A**: Macht Person B zum Contributor des Projektes (in den Projekt-Eigenschaften der GitHub-Web-Seite des
 >   Projektes).
-> - **B**: Holt sich erstmalig eine lokale Version des Remote-Repository mit `clone`.
->
-
-
-### Änderungen synchronisieren
-
+> - **B**: Holt sich erstmalig eine lokale Version des Remote-Repository mit `clone`.  
+1. Änderungen synchronisieren  
 Entwickler **B** ändert etwas und Entwickler A "holt" sich den neuesten Stand auf seinen Rechner.
-
-> #### TODO
->
+> #### TODO  
 > 1. **B**: legt eine neue Bilddatei in den Ordner und fügt das Bild per `<img>`-Tag der HTML-Datei hinzu,
 >   und fügt einen beschreibenden Text in die HTML-Datei ein.
 > 1. **B**: überträgt die Änderung ins lokale Repository (mit `git commit -a` oder mit dem Commit Button in 
