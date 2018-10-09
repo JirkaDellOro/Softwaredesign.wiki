@@ -3,8 +3,8 @@ Aktionen lassen sich in GitHub Desktop auslösen. Soll der `git`-Kommandozeilenb
 entweder die mit GitHub Desktop mitinstallierte App "Git Shell" gestartet werden, oder eine
 Kommandozeile über den Menübefehl ""Repository > Open in PowerShell" eine Kommandozeile geöffnet werden.
 
-# 1. Bildet Zweiergruppen  
-### Ein neues GitHub Projekt  
+# 1. Bildet Zweiergruppen
+# 1. Ein neues GitHub Projekt  
 Entwickler **A** legt ein Projekt an und Entwickler **B** "holt" sich das Projekt auf seinen Rechner.  
 > #### TODO
 > - **A**: legt ein neues Git-Projekt auf Github (z.B. mit `git init` auf der Kommandozeile oder mit 
