@@ -1,3 +1,3 @@
 [[Aufgaben W18 | Home]]
 
-[[Aufgabe 1.1: Körpereigenschaften  | L1: Eigenschaften dreidimensionaler Körper]]  
+[[Aufgabe 0: Einrichten | L1: Git, Github und Clients]]  
