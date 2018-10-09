@@ -40,6 +40,7 @@ Sämtliche bisher vorgenommenen Änderungen sind von Git gespeichert worden. Mit
 - Hinzufügen von neuen Dateien
 - Löschen von Dateien
 - Umbenennen oder Verschieben von Dateien  
+
 der historische Verlauf wird in einem Git-GUI wie z.B. GitHub Desktop oder GitKraken direkt als Liste
 angezeigt. Damit kann sehr gut verfolgt werden, welcher Entwickler wann welche Änderungen vorgenommen hat.
 Hier zeigt sich auch, warum es sinnvoll ist, "gute" Kommentare beim `commit` anzugeben. Zudem sollte man
@@ -66,7 +67,8 @@ einer Kurzversion.
 > - Gebt auf der Kommandozeile ein: `git checkout master`  
 Neben dieser Prozedur können auch einzelne commits rückgängig gemacht werden. Da das Rückgängig machen 
 eine Änderung darstellt, wird dieser Schritt ebenfalls gleich in die History eingetragen. Hier sollte
-man wissen, was man tut, wenn man Commits NICHT in umgekehrter Reihenfolge rückgängig macht!
+man wissen, was man tut, wenn man Commits NICHT in umgekehrter Reihenfolge rückgängig macht!  
+
 > #### TODO
 > Um einen einzelnen Commit rückgängig zu machen:  
 > In GitHub Desktop
@@ -76,7 +78,8 @@ man wissen, was man tut, wenn man Commits NICHT in umgekehrter Reihenfolge rück
 > In der Kommandozeile
 > - `git revert <SHA> --no-edit`  
 Schließlich können alte Zustände auch dauerhaft wieder hergestellt werden, d.h. alle später 
-hinzugekommenen commits werden gelöscht.
+hinzugekommenen commits werden gelöscht.  
+
  > #### TODO
  > Um einen alten Commit ***dauerhaft*** als letzten Stand festzulegen, 
  > - in der Kommandozeile `git reset <SHA>` eingeben.
@@ -85,7 +88,8 @@ Viele Dateien in Software-Projekten sind Text-Dateien. Git (wie auch andere Sour
 ist in der Lage, nach einer Änderung festzustellen, welche Zeilen von Änderungen betroffen sind.
 Wird eine Datei von zwei Entwicklern zwar gleichzeitig geändert, befinden sich die Änderungen aber
 in unterschiedlichen Zeilen, führt Git die Änderungen *automatisch* zusammen.  
-Ein solches Zusammenführen von Änderungen, ob automatisch oder Manuell, nennt man ***Merge***
+Ein solches Zusammenführen von Änderungen, ob automatisch oder Manuell, nennt man ***Merge***  
+
 > #### TODO
 > 1. **A** ändert die Titelzeile der HTML-Datei und speichert die Datei lokal
 > 2. **B** ändert den Text im Body der HTML-Datei uns speichert die Datei lokal
