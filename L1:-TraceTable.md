@@ -17,7 +17,7 @@ Vervollständigen Sie die im Seminar begonnene TraceTable für diese Funktion:
 ```
 Beantworten Sie die Frage, was der Sinn dieser Funktion sein könnte und schreiben Sie einige Beispiele Rückgabewerte bei verschiedenen Parameterwerte.
 # Reverse Engineering
-Finden Sie mit Hilfe von TraceTables heraus, wie die Funktion ConvertNumberFromSystemToSystem arbeitet und beschreiben Sie Aufgabe, Sinn und nennen Sie Beispiele der Zuordnung von Ein- und Ausgabe.
+Finden Sie mit Hilfe von TraceTables heraus, wie die Funktion ConvertNumberFromSystemToSystem arbeitet, beschreiben Sie deren Aufgabe und nennen Sie Beispiele der Zuordnung von Ein- und Ausgabe.
 ```
             int ConvertNumberFromSystemToSystem(int number, int fromSystem, int toSystem)
             {
@@ -55,6 +55,6 @@ Finden Sie mit Hilfe von TraceTables heraus, wie die Funktion ConvertNumberFromS
                 return result;
             }
 ```
-Implementiere Sie diese Funktionalitäten in ein lauffähiges Programm. Ein Nutzer soll eine sinnvolle Eingabe machen können und ein entsprechend erwartetes Ergebnis in der Konsole erhalten.
+Implementieren Sie diese Funktionalitäten in ein lauffähiges Programm. Ein Nutzer soll eine sinnvolle Eingabe machen können und ein entsprechend erwartetes Ergebnis in der Konsole erhalten.
 # Optimierung
 Wie könnte man den Code vereinfachen bzw. optimieren?
