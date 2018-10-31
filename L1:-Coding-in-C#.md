@@ -1,0 +1,1 @@
+Arbeiten Sie die Todos in Lektion https://github.com/JirkaDellOro/Softwaredesign/tree/master/L02_ProgrammierenInC%23_1 ab
