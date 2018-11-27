@@ -9,3 +9,5 @@
 [[Aufgabe 4: CleanCode| L1: CleanCode-Dreher]] 
 
 [[Aufgabe 5: Quiz| L2: Quiz]] 
+
+[[Aufgabe 6: Quiz Extended| L2: Quiz Extended]] 
