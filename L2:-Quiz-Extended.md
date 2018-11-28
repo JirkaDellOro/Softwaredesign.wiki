@@ -6,3 +6,9 @@ Das Quiz-Spiel soll um andere Aufgabentypen erweitert werden. Diese sollen sein
 - Freitextantwort: ein Lösungswort muss eingegeben werden und exakt mit dem hinterlegten übereinstimmen
 
 Für jeden Aufgabentyp sollen wieder bereits vorgefertigte Aufgaben bereit stehen, der Nutzer kann aber zudem jederzeit während des Programmlaufs neue hinzufügen.
+
+# Aufgabe
+Erstellt ein Klassendiagramm und entsprechende Aktivitätsdiagramme, welche die Strukturen und Algorithmen des Gesamtprogramms vollständig beschreiben
+
+# Vorbereitung
+Arbeitet Lektion 6 "UML" durch. Die Übungen darin sind für diese Aufgabe nicht verpflichtend, aber sicher hilfreich. Wichtig ist, dass ihr den Inhalt aufsaugt und verinnerlicht.
