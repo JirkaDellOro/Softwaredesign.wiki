@@ -5,9 +5,9 @@ Die Verlosung der noch unvergebenen Konzepte an die im Seminar nicht anwesenden 
 |Coderi|Konzepteri|
 |---|---|
 |Andreas|Dominik|
-- Hatice - Moritz
-- Bilge - Nikola
-- Deniz - Bilge
-- Nikola - Chiara
-- Henri - Deniz
-- Tugba - Andreas
+|Hatice|Moritz
+|Bilge|Nikola
+|Deniz|Bilge
+|Nikola|Chiara
+|Henri|Deniz
+|Tugba|Andreas
