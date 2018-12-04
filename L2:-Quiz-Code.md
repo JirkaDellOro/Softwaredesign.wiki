@@ -2,7 +2,7 @@ Setzt das Konzept des ausgewählten Kommilitonis vollständig um. Beachtet dabei
 
 Die Verlosung der noch unvergebenen Konzepte an die im Seminar nicht anwesenden Person ergab folgende Zuordnung:
 
-|Coder|Konzepter|
+|Coderi|Konzepteri|
 |---|---|
 |Andreas|Dominik|
 - Hatice - Moritz
