@@ -1,0 +1,1 @@
+Setzt das Konzept des ausgewählten Kommilitonis vollständig um. Beachtet dabei strikt die C#-GuideLines und Clean Code. Sofern nicht-triviale Teile im Konzept fehlen oder falsch sind, ersetzt oder repariert sie nicht eigenmächtig, sondern kontaktiert das Konzepteri.
