@@ -11,3 +11,5 @@
 [[Aufgabe 5: Quiz| L2: Quiz]] 
 
 [[Aufgabe 6: Quiz Extended| L2: Quiz Extended]] 
+
+[[Aufgabe 7: Quiz Code| L2: Quiz Code]] 
