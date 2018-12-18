@@ -13,3 +13,5 @@
 [[Aufgabe 6: Quiz Extended| L2: Quiz Extended]] 
 
 [[Aufgabe 7: Quiz Code| L2: Quiz Code]] 
+
+[[Aufgabe 8: Generischer Baum| L3: Generischer Baum]] 
