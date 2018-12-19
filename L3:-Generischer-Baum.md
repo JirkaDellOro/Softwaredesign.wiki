@@ -7,7 +7,7 @@ Beispielsweise könnte folgender Code
 var tree = new Tree<String>();
 var root = tree.CreateNode("root");
 var child1 = tree.CreateNode("child1");
-var child2 = tree.CreateNode("child1");
+var child2 = tree.CreateNode("child2");
 root.AppendChild(child1);
 root.AppendChild(child2);
 var grand11 = tree.CreateNode("grand11");
@@ -29,6 +29,6 @@ root
 *child1
 **grand11
 **grand13
-*child1
+*child2
 **grand21
 ```
