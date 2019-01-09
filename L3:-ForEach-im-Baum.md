@@ -9,7 +9,7 @@ Implementieren Sie eine Methode mit dem Namen `ForEach(...)` in Ihrer Baumknoten
             Console.Write(node + " | ");
         }
 ```
-Bei einem Programmlauf sollten Sie nun zusätzlich folgende Ausgabe erhalten
+Bei einem Programmlauf sollten Sie nun zusätzlich folgende Ausgabe erhalten  
 `root | child1 | grand11 | grand13 | child1 | grand21 |`
 
 
