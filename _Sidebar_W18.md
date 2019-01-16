@@ -16,4 +16,8 @@
 
 [[Aufgabe 8: Generischer Baum| L3: Generischer Baum]]  
 
-[[Aufgabe 9: ForEach im Baum| L3: ForEach im Baum]] 
+[[Aufgabe 9: ForEach im Baum| L3: ForEach im Baum]]  
+
+[[Aufgabe 10: Unit Test| L3: Unit Test]]  
+
+[[Abschlussaufgabe: Stundenplan| L4: Stundenplan]]  
