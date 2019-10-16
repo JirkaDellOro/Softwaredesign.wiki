@@ -2,6 +2,6 @@ Entwerfen Sie eine Methode ```ConvertDecimalToHexal(int dec)``` welche einen bel
 
 Auf Basis der gewonnenen Erkenntnisse entwickeln Sie dann eine Methode ```ConvertToBaseFromDecimal(int toBase, int dec)```, welche außer des Integer-Wertes für die umzuwandelnde Zahl auch einen Wert für die verwendete Basis entgegen nimmt und die Zahl im entsprechenden System zurück liefert. Entwickeln Sie analog eine Methode ```ConvertToDecimalFromBase(int fromBase, int number)```
 
-Entwickeln Sie schließlich eine Methode ```ConvertNumberToBaseFromBase(int number, int toBase, int fromBase)``` kreieren, welche eine Zahl von einem beliebigen Zahlensystem in ein beliebiges anderes konvertieren kann.  Der Wert der verwendeten Basen muss dabei zwischen 2 und 10 liegen, da sonst weitere Zeichen erforderlich wären.
+Entwickeln Sie schließlich eine Methode ```ConvertNumberToBaseFromBase(int number, int toBase, int fromBase)```, welche eine Zahl von einem beliebigen Zahlensystem in ein beliebiges anderes konvertieren kann.  Der Wert der verwendeten Basen muss dabei zwischen 2 und 10 liegen, da sonst weitere Zeichen erforderlich wären.
 
 Schreiben Sie ein passendes Hauptprogramm, welches als Argumente die Basen und die umzuwandelnde Zahl auswertet und das Ergebnis der Konversion wohlformatiert ausgibt.
