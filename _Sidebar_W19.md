@@ -6,4 +6,4 @@
 
 [[Aufgabe 2: Zahlensystem e| L2: Zahlensysteme]]
 
-[[Aufgabe 3: OXO-Activity | L3:-Aktivitätsdiagramm-zu-OXO
+[[Aufgabe 3: OXO-Activity | L3: Aktivitätsdiagramm zu OXO
