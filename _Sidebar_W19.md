@@ -8,4 +8,6 @@
 
 [[Aufgabe 3: OXO-Activity | L3: Aktivitätsdiagramm zu OXO]]  
 
-[[Aufgabe 4: Quiz 1 | L2: Quiz]]  
+[[Aufgabe 4: Quiz 1 | L2: Quiz]]   
+
+[[Aufgabe 5: Quiz 2 | L2: Quiz Extended]]  
