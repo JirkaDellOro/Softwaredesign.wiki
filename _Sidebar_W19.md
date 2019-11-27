@@ -11,3 +11,6 @@
 [[Aufgabe 4: Quiz 1 | L2: Quiz]]   
 
 [[Aufgabe 5: Quiz 2 | L2: Quiz Extended]]  
+
+[[Aufgabe 6: Generischer Baum| L3: Generischer Baum]]   
+
