@@ -14,3 +14,4 @@
 
 [[Aufgabe 6: Generischer Baum| L3: Generischer Baum]]   
 
+[[Aufgabe 7: ForEach im Baum| L3: ForEach im Baum]]   
