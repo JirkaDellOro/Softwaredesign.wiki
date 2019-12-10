@@ -15,3 +15,9 @@
 [[Aufgabe 6: Generischer Baum| L3: Generischer Baum]]   
 
 [[Aufgabe 7: ForEach im Baum| L3: ForEach im Baum]]   
+
+[[Aufgabe 8: Oberver-Pattern im Baum| ]]   
+
+[[Aufgabe 9: Iterator-Pattern im Baum| L03_Iterator-im-Baum]]   
+
+
