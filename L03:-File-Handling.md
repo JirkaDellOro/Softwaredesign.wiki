@@ -1,0 +1,1 @@
+Füttere den Baum oder das Quiz mit externen Daten. Die Informationen sollen aus einer beiliegenden Datei geladen und damit die Datenstrukturen aufgebaut werden. Suche hierfür ein geeignetes Datenformat, das von Menschen leicht, intuitiv und möglichst fehlerarm bearbeitet werden kann.
