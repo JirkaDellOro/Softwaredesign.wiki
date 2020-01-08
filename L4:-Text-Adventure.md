@@ -24,7 +24,9 @@ Adventures leben von der Interaktion mit Charakteren in der Spielwelt. Integrier
 
 1. Entwerfen Sie umfangreiche und syntaktisch korrekte Aktivitätsdiagramme für die wichtigsten zu verwendenden Algorithmen.  
 
-Hinweise: Achten Sie darauf, dass Sie Daten und Algorithmen trennen. Das bedeutet, dass es möglich sein muss, weitere Räume und Plätze, Gegenstände und Charaktere ins Spiel zu integrieren, wobei lediglich die Erzeugung und Platzierung im Programm angegeben werden muss und keine weiteren Änderungen der Programmlogik erforderlich sind. Zur Implementation eines neuen, komplexen Charakterstyps darf nur die Notwendigkeit der Erweiterung einer Subklasse bestehen. Achten Sie auch darauf, dass das Programm sinnvoll auf mehrere Code-Dokumente verteilt werden soll. 
+1. Entwerfen Sie Strukturen für die Dateien, welche den Aufbau eines Adventures und dessen vollständigen Startzustand beschreiben. 
+
+Hinweise: Achten Sie darauf, dass Sie Daten und Algorithmen trennen. Das Adventure selbst wird ausschließlich durch die Beschreibungsdatei definiert, die zur Laufzeit hinzugeladen wird. Damit kann ein Gamedesigner leicht weitere Räume und Plätze, Gegenstände und Charaktere ins Spiel zu integrieren und dieses erweitern ohne dass Änderungen der Programmlogik erforderlich sind. Zur Implementation eines neuen, komplexen Charakterstyps darf nur die Notwendigkeit der Erweiterung einer Subklasse und der Logik zur Erzeugung von Instanzen derselben aufgrund der Daten in der Beschreibungsdatei bestehen. Achten Sie auch darauf, dass das Programm sinnvoll auf mehrere Code-Dokumente verteilt werden soll. 
 
 ###  Produktion  
 Setzen Sie das Programm syntaktisch korrekt Schritt für Schritt in C#-Code um. Beachten Sie dabei die im Rahmen dieser Veranstaltung vermittelten Inhalte und unsere [Code-Konventionen](https://github.com/JirkaDellOro/Softwaredesign/blob/master/L04_CleanCode/readme.md#konventionen-von-prof-m%C3%BCller), sowie die von [Microsoft](https://docs.microsoft.com/de-de/dotnet/csharp/programming-guide/inside-a-program/coding-conventions)
