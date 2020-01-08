@@ -1,7 +1,7 @@
 ### Abschlussaufgabe  
 Entwickeln Sie ein Text-Adventure (https://de.wikipedia.org/wiki/Adventure#Text-Adventures)
 
-Die Spielerin soll ihren Avatar zwischen Räumen und Plätzen navigieren können, hierzu stehen ihr Befehle wie beispielsweise `north(n), east(e), west(w), south(s)` zur Verfügung, die sie über die Konsole eingibt (in Klammern sind Vorschläge für Kürzel angegeben). Sofern in der angegebenen Richtung eine Verbindung zu einem anderen Raum existiert, wechselt der Avatar in jenen. Nach jeder Navigation wird eine kurze Beschreibung des aktuell umgebenden Raumes und eine Liste der darin befindlichen aufnehmbaren Gegenstände angezeigt. Durch Eingabe von z.B. `look (l)` wird diese Ausgabe wiederholt. `take(t) <item>` fügt den als <item> angegebenen Gegenstand dem Inventar der Spielerin an und entfernt ihn aus dem Raum. Mit `inventory(t)` wird die Liste der aufgenommenen Gegenstände angezeigt. Per `drop(d) <item>` wird ein mit <item> angegebener Gegenstand umgekehrt aus dem Inventar entfernt und in den Raum gelegt. An einem Ort abgelegte Gegenstände verbleiben dort und können auch nur dort wieder aufgenommen werden. 
+Die Spielerin soll ihren Avatar zwischen Räumen und Plätzen navigieren können, hierzu stehen ihr Befehle wie beispielsweise `north(n), east(e), west(w), south(s)` zur Verfügung, die sie über die Konsole eingibt (in Klammern sind Vorschläge für Kürzel angegeben). Sofern in der angegebenen Richtung eine Verbindung zu einem anderen Raum existiert, wechselt der Avatar in jenen. Nach jeder Navigation wird eine kurze Beschreibung des aktuell umgebenden Raumes und eine Liste der darin befindlichen aufnehmbaren Gegenstände angezeigt. Durch Eingabe von z.B. `look (l)` wird diese Ausgabe wiederholt. `take(t) <item>` fügt den als <item> angegebenen Gegenstand dem Inventar der Spielerin an und entfernt ihn aus dem Raum. Mit `inventory(i)` wird die Liste der aufgenommenen Gegenstände angezeigt. Per `drop(d) <item>` wird ein mit <item> angegebener Gegenstand umgekehrt aus dem Inventar entfernt und in den Raum gelegt. An einem Ort abgelegte Gegenstände verbleiben dort und können auch nur dort wieder aufgenommen werden. 
 
 Die Abbildung zeigt ein solches Fenster nach der Eingabe von `look` in einem beispielhaften Raum. 
 ```
@@ -19,6 +19,8 @@ Adventures leben von der Interaktion mit Charakteren in der Spielwelt. Integrier
 
 ### Konzeption  
 1. Entwerfen Sie zunächst eine Karte von einem Adventure mit wenigen (etwa 5) Räumen, Plätzen, Gegenständen und Charakteren, um sich einen Überblick über die Anforderungen zu verschaffen.
+
+1. Entwerfen Sie sinnvolle Use-Case-Diagramme.  
 
 1. Entwerfen Sie vollständige und syntaktisch korrekte Klassendiagramme für die unterschiedlichen Entitäten im Spiel. Identifizieren Sie sinnvolle Klassenhierarchien und planen Sie diese.  
 
