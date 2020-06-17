@@ -9,3 +9,6 @@
 [[Aufgabe 3: Quiz | L2: Quiz]]
 
 [[Aufgabe 4: Quiz Extended| L2: Quiz Extended]]
+
+[[Aufgabe 5a: Generischer Baum | L3: Generischer Baum]]
+[[Aufgabe 5b: Suche im Baum | L3: Suche im Baum]]
