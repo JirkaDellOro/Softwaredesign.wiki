@@ -1,1 +1,1 @@
-Erweitern Sie den Code aus Aufgabe 4 um eine Methode, welche eine Suche im Baum implementiert. Als Parameter wird ein Suchmuster vom generischen Typ übergeben. Zurückgeliefert wird eine Liste von Verweise auf Knoten im Baum, deren Inhalte dem Suchmuster entsprechen.
+Erweitern Sie den Baum um eine Methode, welche eine Suche im Baum implementiert. Als Parameter wird ein Suchmuster vom generischen Typ übergeben. Zurückgeliefert wird eine Liste von Verweise auf Knoten im Baum, deren Inhalte dem Suchmuster entsprechen.
