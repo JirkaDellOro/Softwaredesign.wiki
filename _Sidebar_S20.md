@@ -12,3 +12,5 @@
 
 [[Aufgabe 5a: Generischer Baum | L3: Generischer Baum]]
 [[Aufgabe 5b: Suche im Baum | L3: Suche im Baum]]
+
+[[Aufgabe 6: Weitere Muster im Baum | L3: Weitere Muster im Baum]]
