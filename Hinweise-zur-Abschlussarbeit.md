@@ -1,15 +1,13 @@
 Gehe bei der Konzeption und Produktion der Abschlussarbeit folgendermaßen vor:
 # Hilfe
-  * Nutze weiter Github um mit deinen Betreuern zu kommunizieren. Wir stehen bereit und freuen uns, helfen zu können. Dies gilt für die Konzeption ebenso wie für die Produktion.
+  * Nutze weiter Github um mit dem Dozenten und deinen Kommilitonen zu kommunizieren. In der Softwareentwicklung gehört es zu Kultur und Etikette sich gegenseitig zu helfen. Warte nicht lange um einen Issue zu einem Problem zu posten. Wenn Du das Problem dann selbst löst, poste die Lösung und schließe den Issue wieder. Somit verlierst Du keine Zeit weil Du zu lange alleine an einem Problem grübelst und erst dann andere einbindest. Dies gilt für die Konzeption ebenso wie für die Produktion.
   * Stelle dabei sicher, dass Du die aktuellen Daten leicht zugänglich gemacht hast. Versieh die Anfrage gleich mit allen erforderlichen Links, so dass wir nicht suchen und raten müssen.
-  * Wenn wir Pull-Requests erstellen, 'merge' diese nicht gleich in dein Repository, sondern schauen dir die Änderungen an. Möglicherweise hinterlassen wir nur unformatierte Kommentare, die mit der Codesyntax inkompatibel sind. Sofern das mergen angebracht ist, werden wir das explizit mitteilen.
+  * Wenn wir Pull-Requests erstellen, 'merge' diese nicht gleich in dein Repository, sondern schaue dir die Änderungen an. Möglicherweise hinterlassen Helfer nur unformatierte Kommentare, die mit der Codesyntax inkompatibel sind. Sofern das mergen angebracht ist, soll das explizit mitgeteilt werden.
 
 # Konzeption
 ## Funktionale Analyse
   * Beschäftige dich zunächst noch nicht mit der Frage, wie Du dein Konzept umsetzen willst, sondern nur damit, welches Erlebnis der Nutzer haben soll und wie er mit der Anwendung interagiert.
-  * Lege die Plattform (PC, Mobil) entsprechend nachvollziehbarer Kriterien fest und dokumentiere dies.
   * Erstelle Skizzen, gerne handgezeichnet, welche darstellen, was der Nutzer während des Interaktionsverlaufs sieht.
-  * Beschreibe, wie und welche andere Information noch zum Nutzer gelangt, beispielsweise akustisch.
   * Erstelle Anwendungsfalldiagramme, für komplexere Interaktionsabläufe kannst Du auch domänenübergreifende Aktivitätsdiagramme zeichnen, mit dem Nutzer und dem/der System/e als "Schwimmbahnen"
   * Überlege auch, wie gegebenenfalls Objekte untereinander interagieren, und unter welchen Bedingungen bestimmte
 Interaktionen nicht möglich sind.
@@ -26,7 +24,7 @@ Interaktionen nicht möglich sind.
 
 # Produktion
   * Erst wenn deine Konzeption ein funktionsfähiges System darstellt und obigem Merksatz nahe kommt, beginne mit der Produktion.
-  * Implementiere deine Abschlussarbeit syntaktisch korrekt gemäß deiner technischen Analyse und nach den festgelegten Stil-Regeln mit Hilfe von Typescript, Nodejs, MongoDB, HTML, und CSS.
+  * Implementiere deine Abschlussarbeit syntaktisch korrekt gemäß deiner technischen Analyse und nach den festgelegten Stil-Regeln.
   * Teste die Applikation regelmäßig, ausgiebig und frühzeitig. Lasse auch andere Personen testen um festzustellen, ob die Anwendung bedienbar und fehlertolerant ist.
   * Achte darauf, dass Du deinen Code häufig in dein Repository überträgst und dabei sinnvolle Nachrichten schreibst. Übertrage ihn dann auch gleich auf Github!
 
@@ -36,8 +34,8 @@ Interaktionen nicht möglich sind.
   * Platziere ebenso einen Link zu der Stelle in deinem Github-Repository, an dem der Quellcode und das Designdokument zu finden ist.
   * Stelle zudem auf diese Art auch ein gepacktes Archiv zur Verfügung, welches folgende Daten enthält
     * Das Designdokument 
-    * Die Projektordner inklusive aller erforderlichen Dateien, also auch Bild- und Audiodaten
-    * Eine kurze Anleitung zur Installation der Anwendung unter Berücksichtigung der erforderlichen Dienste (z.B. Heroku, MongoDB etc.) 
+    * Die Projektordner inklusive aller erforderlichen Dateien, also auch Bild- und Audiodaten sofern genutzt
+    * Eine kurze Anleitung zur Installation der Anwendung unter Berücksichtigung der erforderlichen Dienste
     * Eine kurze Anleitung zur Interaktion mit der Anwendung
 
 ## Spielerische Anwendung
