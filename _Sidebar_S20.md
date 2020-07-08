@@ -14,3 +14,5 @@
 [[Aufgabe 5b: Suche im Baum | L3: Suche im Baum]]
 
 [[Aufgabe 6: Weitere Muster im Baum | L3: Weitere Muster im Baum]]
+
+[[Hinweise zur Abschlussarbeit | Hinweise zur Abschlussarbeit]]
