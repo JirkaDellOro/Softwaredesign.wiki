@@ -13,7 +13,7 @@ Gehe bei der Konzeption und Produktion der Abschlussarbeit folgendermaßen vor:
 Interaktionen nicht möglich sind.
 
 ## Technische Analyse
-  * Überlegen nun, wie deine Anwendung umgesetzt werden könnte. Höchstwahrscheinlich wirst Du dies nicht sofort von Anfang bis Ende durchdenken und niederschreiben können.
+  * Überlege nun, wie deine Anwendung umgesetzt werden könnte. Höchstwahrscheinlich wirst Du dies nicht sofort von Anfang bis Ende durchdenken und niederschreiben können.
   * Erstelle Klassendiagramme und wende dabei die Prinzipien, Fragen und Regeln der objektorientierten Modellierung an.
   * Erstelle daher Aktivitätsdiagramme auf verschiedenen Detailebenen.
   * Meist empfiehlt es sich, zuerst einen groben Ablauf darzustellen, um Teilaspekte zu identifizieren. Erstelle dann für die Teilprobleme wieder Aktivitätsdiagramme. So wandert dein Fokus von „wie setzte ich die Anwendung um?“ zu „wie setze ich diesen Teil oder diesen Aspekt der Anwendung um?“. 
